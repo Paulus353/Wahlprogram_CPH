@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CPH – Wahlprogramm 2026</title>
+
+<style>
+:root {
+    --blue: #0b1f3a;       /* dunkelblau */
+    --turquoise: #1fb6b6;  /* türkis */
+    --gold: #d4af37;       /* gold */
+    --white: #ffffff;
+    --light: #f4f7fb;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--light);
+    color: #1a1a1a;
+}
+
+/* NAVBAR */
+nav {
+    background: var(--blue);
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1 {
+    margin: 0;
+    font-size: 1.3em;
+    letter-spacing: 1px;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-size: 0.95em;
+}
+
+/* HERO */
+header {
+    background: linear-gradient(120deg, var(--blue), #123d6b);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+header h2 {
+    font-size: 3em;
+    margin-bottom: 15px;
+}
+
+header p {
+    font-size: 1.2em;
+    color: var(--gold);
+}
+
+/* SECTIONS */
+section {
+    max-width: 1100px;
+    margin: 70px auto;
+    padding: 0 20px;
+}
+
+h3 {
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    color: var(--blue);
+}
+
+.line {
+    width: 70px;
+    height: 4px;
+    background: var(--gold);
+    margin-bottom: 30px;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+    border-left: 5px solid var(--turquoise);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+.card b {
+    display: block;
+    margin-bottom: 10px;
+    color: var(--blue);
+}
+
+/* STRONG SECTION */
+.banner {
+    background: linear-gradient(120deg, var(--turquoise), #159c9c);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+    font-size: 1.4em;
+    margin-top: 60px;
+}
+
+.banner span {
+    color: var(--gold);
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    background: var(--blue);
+    color: #cbd5e1;
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 0.9em;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h1>CPH</h1>
+    <div>
+        <a href="#fundament">Fundament</a>
+        <a href="#positionen">Positionen</a>
+        <a href="#massnahmen">Maßnahmen</a>
+    </div>
+</nav>
+
+<header>
+    <h2>Christliche Partei Helvaria</h2>
+    <p>Aus der Mitte – für das Ganze</p>
+</header>
+
+<section id="fundament">
+    <h3>Unser Fundament</h3>
+    <div class="line"></div>
+    <div class="grid">
+        <div class="card"><b>Tradition</b><p>Bewährtes schützen, ohne den Blick für das Notwendige zu verlieren. Unsere Geschichte ist Kompass, nicht Kette.</p></div>
+        <div class="card"><b>Leistung</b><p>Wer sich engagiert und einsetzt, verdient Anerkennung und faire Bedingungen – nicht Bürokratie und Abgabenlast.</p></div>
+        <div class="card"><b>Verantwortung</b><p>Freiheit bedeutet Mitverantwortung – für die eigene Familie, die Gemeinschaft und kommende Generationen.</p></div>
+        <div class="card"><b>Recht & Stabilität</b><p>Ein verlässlicher Rechtsstaat schützt jeden Bürger gleich. Regeln gelten – für alle und ohne Ausnahme.</p></div>
+        <div class="card"><b>Disziplin</b><p>Konsequenz in Wort und Tat. Versprechen werden gehalten, Entscheidungen klar begründet.</p></div>
+        <div class="card"><b>Unternehmertum</b><p>Initiative, Eigenverantwortung und Mut zum Risiko sind das Rückgrat eines blühenden Helvaria.</p></div>
+    </div>
+</section>
+
+<section id="positionen">
+    <h3>Unsere Positionen</h3>
+    <div class="line"></div>
+    <div class="grid">
+        <div class="card"><b>Helvaria stabilisieren</b><p>Solide Finanzen, verlässliche Institutionen und eine Regierung, die handelt statt verwaltet.</p></div>
+        <div class="card"><b>Selbstbestimmung stärken</b><p>Der Bürger ist mündig. Entscheidungen sollen dort getroffen werden, wo sie hingehören – beim Menschen selbst.</p></div>
+        <div class="card"><b>Steuern senken</b><p>Wer arbeitet und investiert, soll den Ertrag seiner Arbeit behalten. Weniger Belastung, mehr Freiheit.</p></div>
+        <div class="card"><b>Familien fördern</b><p>Die Familie ist die stärkste Gemeinschaft. Wir stärken sie finanziell und gesellschaftlich.</p></div>
+        <div class="card"><b>Barrieren abbauen</b><p>Unnötige Hindernisse kosten Zeit und Kraft. Wir schaffen Raum für Ideen und Wachstum.</p></div>
+        <div class="card"><b>Wirtschaft & Tourismus</b><p>Attraktive Rahmenbedingungen sichern Arbeitsplätze und Wohlstand.</p></div>
+        <div class="card"><b>Sicherheit & Grenzen</b><p>Geordnete Einwanderung und konsequente Kontrolle schützen die innere Sicherheit.</p></div>
+        <div class="card"><b>Infrastruktur</b><p>Investitionen in Straßen, Netze und Digitalisierung sichern die Zukunft.</p></div>
+        <div class="card"><b>Korruption bekämpfen</b><p>Transparenz und harte Konsequenzen bei Amtsmissbrauch.</p></div>
+    </div>
+</section>
+
+<section id="massnahmen">
+    <h3>Konkrete Maßnahmen</h3>
+    <div class="line"></div>
+    <div class="grid">
+        <div class="card"><b>Gezielte Familienförderung</b><p>Steuerentlastungen, höhere Kinderzulagen und bessere Betreuungsangebote.</p></div>
+        <div class="card"><b>Infrastruktur durch Investoren</b><p>Private Investitionen entlasten den Staat und beschleunigen den Ausbau.</p></div>
+        <div class="card"><b>Steuersenkungen</b><p>Gezielte Entlastung für Wirtschaft, Tourismus und Handel.</p></div>
+        <div class="card"><b>Aktienvorsorge</b><p>Einfacher Zugang zu kapitalgedeckter Altersvorsorge durch steuerliche Anreize.</p></div>
+        <div class="card"><b>Regulierungen abbauen</b><p>Weniger Bürokratie schafft mehr Raum für Innovation und Wachstum.</p></div>
+    </div>
+</section>
+
+<div class="banner">
+    Ein starkes <span>Helvaria</span> braucht klare Werte,<br>
+    Verantwortung und Zukunftsdenken.
+</div>
+
+<footer>
+    Christliche Partei Helvaria (CPH) · Wahlprogramm 2026
+</footer>
+
+</body>
+</html>
